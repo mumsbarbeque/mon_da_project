@@ -1,0 +1,51 @@
+record_id,ai_label,ai_reason
+1015,negative,Uses sarcasm ('lightning fast') to complain about a four-hour wait.
+1027,neutral,Factual statistical information regarding triage presentation volumes.
+1028,neutral,Administrative recruitment post for registered nurses.
+1029,neutral,Factual administrative update regarding clinical pathway criteria.
+1032,negative,Expresses frustration over long waiting room time and broken system.
+1033,positive,Dominant overall judgment praises high quality of care received.
+1038,positive,Praises telehealth follow-up for saving a second hospital visit.
+1039,negative,Expresses frustration about a two-hour wait before being seen.
+1041,negative,Sarcastic remarks about waiting room time indicate a negative experience.
+1045,positive,Expresses gratitude for professional and kind triage staff.
+1057,positive,Dominant sentiment praises incredible nursing care despite the wait.
+1059,positive,Praises telehealth follow-up service for saving an unnecessary trip.
+1066,positive,Praises telehealth follow-up service for saving an extra trip.
+1070,negative,Uses sarcasm to complain about high parking fees and long wait.
+1075,positive,Praises nurse practitioner for clear explanation and great care.
+1079,negative,Complains about rude and dismissive triage nurse.
+1084,neutral,Factual release of quarterly ED presentation data.
+1090,positive,Praises telehealth follow-up service for convenience.
+1113,neutral,Factual public information about fast-track stream availability.
+1139,neutral,Factual administrative reminder regarding hospital fast-track stream.
+1140,negative,Complains about unsafe physician staffing levels.
+1150,negative,Reports rude and dismissive behavior by triage nurse.
+1152,negative,Uses sarcasm to criticize a five-hour wait.
+1180,negative,Complains about rude and dismissive treatment at triage.
+1191,positive,Commends ED for fast processing under two hours.
+1240,negative,Sarcastic comment highlighting a poor waiting room experience.
+1242,negative,Describes rude and dismissive behavior from triage staff.
+1255,negative,Complains about unanswered phone calls to ED.
+1258,negative,Expresses frustration over unanswered phone calls to regional ED.
+1259,positive,Negation indicates wait time was acceptable and better than expected.
+1295,positive,Overall judgment is positive due to incredible nursing care.
+1331,negative,Sarcastic expression about waiting all night.
+1335,neutral,Administrative job recruitment posting for nurses.
+1342,positive,Compliments triage team for professional and kind behavior.
+1345,positive,Expresses gratitude to professional and kind triage staff.
+1346,neutral,Administrative announcement for an upcoming community info session.
+1349,neutral,Factual nurse recruitment advertisement.
+1352,positive,Positive feedback on helpful telehealth follow-up service.
+1355,neutral,Informational reminder about hospital fast-track services.
+1357,neutral,Public informational statement about triage fast-track streams.
+1358,negative,Expresses anger over long wait for an elderly patient.
+1359,positive,Expresses appreciation for convenient telehealth follow-up care.
+1367,neutral,Factual clinical update on short stay unit criteria.
+1373,positive,"Dominant judgment praises thorough, kind doctor despite long wait."
+1385,positive,Praises quick visit completed in under two hours.
+1386,positive,Praises nurse practitioner for clear communication and good care.
+1389,positive,Overall sentiment is positive regarding high quality of care.
+1393,negative,Criticizes understaffing issues in the local ED.
+1404,negative,Uses sarcasm to express frustration over expensive parking and long wait.
+1421,negative,Complains about long ambulance offload delays and ramping.

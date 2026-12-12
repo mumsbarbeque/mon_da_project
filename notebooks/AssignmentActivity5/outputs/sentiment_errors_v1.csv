@@ -1,0 +1,5 @@
+record_id,tweet_text,label,ai_sentiment,ai_reason,comments,error_category
+1057,ED wait at emergency was 90 minutes but the nurses were absolutely incredible once we got in.,negative,positive,Praising nurses for being incredible despite a 90 minute wait.,"mixed sentiment, dominant clause used",mixed sentiment
+1295,ED wait at emergency was 2 hours but the nurses were absolutely incredible once we got in.,negative,positive,Praises incredible nurses who provided care despite a 2-hour wait.,"mixed sentiment, dominant clause used",mixed sentiment
+1331,The wait at the children’s hospital ED wasn’t as bad as people say. In and out in all night.,positive,negative,Sarcastic remark about taking all night to be seen.,"negation, positive despite negative words",ground-truth / data quality
+1373,Waited 5 hours but the doctor who finally saw dad was thorough and kind.,negative,positive,Praises the doctor's thorough and kind care despite a long wait.,"mixed sentiment, dominant clause used",mixed sentiment

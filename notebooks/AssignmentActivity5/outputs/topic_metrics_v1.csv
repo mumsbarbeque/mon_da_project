@@ -1,0 +1,6 @@
+,precision,recall,f1,support
+waiting times,1.0,1.0,1.0,12
+staff,0.842,1.0,0.914,16
+facilities,1.0,1.0,1.0,2
+access,1.0,0.667,0.8,12
+other,0.556,0.625,0.588,8

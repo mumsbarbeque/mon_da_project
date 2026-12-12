@@ -1,0 +1,481 @@
+tweet_id,ai_sentiment,ai_topic,ai_reason,model,prompt_version,prompt_sha256
+1001,negative,waiting times,Sarcastic comment about waiting 90 minutes and counting in emergency.,gemini-3.5-flash,v1,b98c8bdb92186752
+1002,negative,access,Frustrated by four unanswered phone calls to the emergency department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1003,positive,access,Pleased that telehealth follow-up saved an unnecessary second trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1004,neutral,other,Factual report on quarterly ED presentation figures.,gemini-3.5-flash,v1,b98c8bdb92186752
+1005,neutral,other,Informational update about a new triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1006,positive,staff,Praises clear explanations and attentive care from the nurse practitioner.,gemini-3.5-flash,v1,b98c8bdb92186752
+1007,neutral,other,Factual statement regarding annual report presentation numbers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1008,negative,waiting times,Complains about waiting over five hours in the ED waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1009,negative,staff,Expresses concern over severe understaffing and overworked nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1010,positive,staff,Grateful for volunteers guiding patients around the emergency department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1011,positive,staff,Appreciates the clear explanations and care from the nurse practitioner.,gemini-3.5-flash,v1,b98c8bdb92186752
+1012,positive,facilities,Complements the well-designed space of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1013,negative,waiting times,Critical of three-hour ambulance offload delays and ramping.,gemini-3.5-flash,v1,b98c8bdb92186752
+1014,positive,waiting times,Praise for quick service from arrival to discharge under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1015,negative,waiting times,Sarcastically criticizes a four-hour wait as fast service.,gemini-3.5-flash,v1,b98c8bdb92186752
+1016,positive,access,Appreciates telehealth follow-up for avoiding a second trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1017,neutral,other,Factual health department update regarding triage process changes.,gemini-3.5-flash,v1,b98c8bdb92186752
+1018,negative,access,Complains about unanswered phone calls when trying to reach emergency.,gemini-3.5-flash,v1,b98c8bdb92186752
+1019,positive,waiting times,Commends fast emergency care taking under two hours total.,gemini-3.5-flash,v1,b98c8bdb92186752
+1020,neutral,staff,Recruitment announcement for registered nurses for the winter roster.,gemini-3.5-flash,v1,b98c8bdb92186752
+1021,negative,facilities,Criticizes the continued use of outdated paper forms at intake.,gemini-3.5-flash,v1,b98c8bdb92186752
+1022,neutral,other,Announcement regarding updated clinical pathway criteria for short stay.,gemini-3.5-flash,v1,b98c8bdb92186752
+1023,positive,waiting times,Praises fast processing from arrival to discharge under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1024,positive,staff,Expresses gratitude for helpful volunteers assisting emergency visitors.,gemini-3.5-flash,v1,b98c8bdb92186752
+1025,neutral,other,Factual annual report figures on winter ED presentations.,gemini-3.5-flash,v1,b98c8bdb92186752
+1026,positive,facilities,Praises the well-designed space of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1027,neutral,other,Factual report on category 2 triage presentation volume trends.,gemini-3.5-flash,v1,b98c8bdb92186752
+1028,neutral,staff,Job vacancy notice recruiting registered nurses for winter surge.,gemini-3.5-flash,v1,b98c8bdb92186752
+1029,neutral,other,Administrative notice on updated short stay admission criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1030,positive,staff,Overall positive praise for incredible nurses despite a two-hour wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1031,negative,waiting times,Complains about long three-hour ambulance ramping offload delays.,gemini-3.5-flash,v1,b98c8bdb92186752
+1032,negative,waiting times,Unhappy with waiting over five hours in emergency.,gemini-3.5-flash,v1,b98c8bdb92186752
+1033,positive,staff,Praises excellent care despite run-down waiting room facilities.,gemini-3.5-flash,v1,b98c8bdb92186752
+1034,positive,staff,Appreciates clear communication and care provided by the nurse practitioner.,gemini-3.5-flash,v1,b98c8bdb92186752
+1035,neutral,other,Factual information about dedicated fast-track streams in regional ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1036,neutral,other,Factual statistics on children's hospital ED annual presentation numbers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1037,negative,staff,Highlights insufficient nurse staffing levels and excessive workload.,gemini-3.5-flash,v1,b98c8bdb92186752
+1038,positive,access,Pleased with telehealth follow-up eliminating the need for extra trips.,gemini-3.5-flash,v1,b98c8bdb92186752
+1039,negative,waiting times,Upset about waiting two hours before anyone saw her son.,gemini-3.5-flash,v1,b98c8bdb92186752
+1040,neutral,staff,Recruitment posting for registered nurses for the winter surge roster.,gemini-3.5-flash,v1,b98c8bdb92186752
+1041,negative,waiting times,Sarcastic comment about waiting 90 minutes in the waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1042,neutral,other,Factual update regarding clinical admission criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1043,positive,waiting times,Quick service under two hours praised by patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1044,neutral,other,Information announcement regarding community session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1045,positive,staff,Praising triage team for being professional and kind.,gemini-3.5-flash,v1,b98c8bdb92186752
+1046,negative,waiting times,Frustration with waiting 4 hours in the waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1047,neutral,staff,Factual recruitment notice for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1048,positive,access,Positive feedback on telehealth follow-up option saving a trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1049,positive,access,Praises telehealth follow-up for avoiding an extra visit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1050,negative,waiting times,Complaint about an overnight wait for an elderly patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1051,positive,staff,Praise for wonderful staff despite a 90 minute wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1052,positive,waiting times,Positive statement that wait time was not as bad as expected.,gemini-3.5-flash,v1,b98c8bdb92186752
+1053,neutral,other,Factual announcement of published median time statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1054,negative,access,Frustration over unanswered phone calls to ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1055,neutral,staff,Factual job recruitment posting for emergency nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1056,neutral,other,Factual announcement of published median time statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1057,positive,staff,Praising nurses for being incredible despite a 90 minute wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1058,negative,facilities,Complaints about poor toilet facilities and broken water fountain.,gemini-3.5-flash,v1,b98c8bdb92186752
+1059,positive,access,Positive review of telehealth follow-up service.,gemini-3.5-flash,v1,b98c8bdb92186752
+1060,neutral,other,Factual announcement of community info session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1061,positive,staff,Complimenting the triage team's professionalism and kindness.,gemini-3.5-flash,v1,b98c8bdb92186752
+1062,negative,waiting times,Complaint about waiting over 5 hours in the waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1063,negative,access,Frustration with unanswered phone calls to the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1064,positive,staff,Expressing gratitude for ED volunteers helping patients.,gemini-3.5-flash,v1,b98c8bdb92186752
+1065,negative,facilities,Sarcastic complaint about high parking costs during ED visit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1066,positive,access,Positive feedback on telehealth follow-up option.,gemini-3.5-flash,v1,b98c8bdb92186752
+1067,positive,staff,Praising triage team for being professional and kind.,gemini-3.5-flash,v1,b98c8bdb92186752
+1068,positive,staff,Expressing gratitude for ED volunteers helping patients.,gemini-3.5-flash,v1,b98c8bdb92186752
+1069,neutral,other,Announcement of dedicated fast-track stream for certain triage categories.,gemini-3.5-flash,v1,b98c8bdb92186752
+1070,negative,facilities,Sarcastic complaint about high parking fees while waiting.,gemini-3.5-flash,v1,b98c8bdb92186752
+1071,negative,facilities,Overcrowded waiting room with inadequate seating.,gemini-3.5-flash,v1,b98c8bdb92186752
+1072,positive,staff,Praise for triage team being professional and kind.,gemini-3.5-flash,v1,b98c8bdb92186752
+1073,neutral,staff,Factual job recruitment posting for emergency nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1074,negative,access,ED being on bypass due to staff shortages affects access.,gemini-3.5-flash,v1,b98c8bdb92186752
+1075,positive,staff,Praise for nurse practitioner explaining clearly and providing good care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1076,neutral,staff,Factual recruitment notice for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1077,positive,staff,Praising nurse practitioner for clear communication and attentive care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1078,neutral,other,Factual notice on updated clinical pathway and admission criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1079,negative,staff,Complaint about rude and dismissive behavior by triage nurse.,gemini-3.5-flash,v1,b98c8bdb92186752
+1080,negative,access,ED on bypass restricts patient access to emergency care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1081,positive,staff,Expresses gratitude for volunteers helping patients navigate the emergency department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1082,neutral,other,Factual statement regarding presentation figures in an annual report.,gemini-3.5-flash,v1,b98c8bdb92186752
+1083,negative,waiting times,Left without treatment after waiting 90 minutes with a broken wrist.,gemini-3.5-flash,v1,b98c8bdb92186752
+1084,neutral,other,Factual release of quarterly presentation data showing steady seasonal patterns.,gemini-3.5-flash,v1,b98c8bdb92186752
+1085,negative,waiting times,Sarcastic comment complaining about waiting over 90 minutes at the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1086,neutral,other,Informational announcement for an upcoming community info session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1087,positive,facilities,Praise for the well-designed space in the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1088,positive,staff,Grateful for volunteers helping patients find their way around the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1089,positive,waiting times,Praises fast total visit time from arrival to discharge under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1090,positive,access,Praise for telehealth follow-up service saving an unnecessary second trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1091,negative,facilities,Complains about reliance on outdated paper intake forms causing long queues.,gemini-3.5-flash,v1,b98c8bdb92186752
+1092,neutral,other,Factual update on quarterly presentation figures showing steady seasonal patterns.,gemini-3.5-flash,v1,b98c8bdb92186752
+1093,positive,waiting times,Expresses positive sentiment that the wait time was better than expected.,gemini-3.5-flash,v1,b98c8bdb92186752
+1094,negative,waiting times,Left without being seen after waiting 90 minutes for a broken wrist.,gemini-3.5-flash,v1,b98c8bdb92186752
+1095,negative,waiting times,Criticises long 5-hour ambulance offload delays outside emergency.,gemini-3.5-flash,v1,b98c8bdb92186752
+1096,positive,staff,Praises nurse practitioner for clear explanations and attentive care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1097,negative,waiting times,Complains about 3-hour ambulance offload delays outside the hospital.,gemini-3.5-flash,v1,b98c8bdb92186752
+1098,negative,staff,Expresses frustration over unsafe doctor staffing levels on a weekend.,gemini-3.5-flash,v1,b98c8bdb92186752
+1099,positive,staff,Expresses gratitude for volunteers assisting visitors at the local ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1100,neutral,facilities,Factual announcement regarding the opening of a new hospital car park.,gemini-3.5-flash,v1,b98c8bdb92186752
+1101,negative,access,Complains about long travel distance following local ED service downgrade.,gemini-3.5-flash,v1,b98c8bdb92186752
+1102,positive,access,Praise for convenient telehealth follow-up eliminating the need to travel.,gemini-3.5-flash,v1,b98c8bdb92186752
+1103,neutral,other,Factual report on category 2 triage presentation volumes trending high.,gemini-3.5-flash,v1,b98c8bdb92186752
+1104,negative,waiting times,Unhappy about waiting all night with a child before seeing anyone.,gemini-3.5-flash,v1,b98c8bdb92186752
+1105,neutral,other,Factual statement on ED presentation numbers from the annual report.,gemini-3.5-flash,v1,b98c8bdb92186752
+1106,negative,waiting times,Complains about spending all night waiting at emergency before receiving care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1107,negative,waiting times,Sarcastic complaint regarding a 5-hour wait in the emergency department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1108,neutral,other,Factual reminder about the availability of a fast-track triage stream.,gemini-3.5-flash,v1,b98c8bdb92186752
+1109,negative,waiting times,Expresses anger at having to wait six hours before being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1110,negative,staff,Criticises inadequate single-doctor staffing coverage on a Saturday night.,gemini-3.5-flash,v1,b98c8bdb92186752
+1111,negative,access,Complains about recurring ED hospital bypasses restricting patient access.,gemini-3.5-flash,v1,b98c8bdb92186752
+1112,negative,waiting times,Sarcastic reaction to a six-hour wait at emergency.,gemini-3.5-flash,v1,b98c8bdb92186752
+1113,neutral,other,Informational reminder about ED fast-track streams for minor presentations.,gemini-3.5-flash,v1,b98c8bdb92186752
+1114,neutral,other,Factual post sharing published statistics on treatment times.,gemini-3.5-flash,v1,b98c8bdb92186752
+1115,negative,waiting times,Sarcastic tweet criticizing a wait time exceeding two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1116,negative,facilities,Criticises expensive parking rates that prevent people from seeking care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1117,positive,staff,Appreciates volunteers guiding visitors through the children's ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1118,positive,staff,Dominant positive judgment praising the doctor's thorough and kind care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1119,neutral,other,Informational reminder about fast-track stream options for lower category triage.,gemini-3.5-flash,v1,b98c8bdb92186752
+1120,positive,waiting times,Praises rapid throughput from arrival to discharge under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1121,negative,waiting times,Sarcastic complaint about waiting 5 hours in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1122,positive,waiting times,Praising quick service under two hours from arrival to discharge.,gemini-3.5-flash,v1,b98c8bdb92186752
+1123,positive,facilities,Praising the well-designed space of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1124,negative,waiting times,Expressing frustration over a 4-hour wait before being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1125,neutral,other,Factual administrative announcement regarding revised clinical pathway document.,gemini-3.5-flash,v1,b98c8bdb92186752
+1126,negative,access,Complaining about ED being on bypass due to staff shortages.,gemini-3.5-flash,v1,b98c8bdb92186752
+1127,negative,waiting times,Frustration over six-hour ambulance offload delay ramping.,gemini-3.5-flash,v1,b98c8bdb92186752
+1128,neutral,other,Factual report on emergency presentation numbers compared to last year.,gemini-3.5-flash,v1,b98c8bdb92186752
+1129,negative,facilities,Complaint about insufficient seating and overcrowding in the waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1130,positive,access,Praising convenient telehealth follow-up option that saved a trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1131,positive,waiting times,Praising quick service under two hours from arrival to discharge.,gemini-3.5-flash,v1,b98c8bdb92186752
+1132,negative,staff,Concern over severe doctor understaffing on a busy night.,gemini-3.5-flash,v1,b98c8bdb92186752
+1133,negative,access,Frustration over unanswered phone calls to the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1134,positive,facilities,Praising the well-designed space of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1135,positive,facilities,Praising the well-designed space of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1136,negative,waiting times,Left without being seen after waiting all night.,gemini-3.5-flash,v1,b98c8bdb92186752
+1137,negative,waiting times,Disappointed by five-hour wait despite wonderful staff.,gemini-3.5-flash,v1,b98c8bdb92186752
+1138,negative,waiting times,Frustration about a six-hour wait before being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1139,neutral,other,Factual reminder about triage category fast-track options.,gemini-3.5-flash,v1,b98c8bdb92186752
+1140,negative,staff,Concern over severe doctor understaffing on a busy night.,gemini-3.5-flash,v1,b98c8bdb92186752
+1141,neutral,other,Factual report on quarterly ED presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1142,neutral,other,Factual report on quarterly ED presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1143,neutral,other,Factual report on annual ED presentation figures.,gemini-3.5-flash,v1,b98c8bdb92186752
+1144,negative,waiting times,Left without being seen after waiting all night.,gemini-3.5-flash,v1,b98c8bdb92186752
+1145,neutral,staff,Job recruitment announcement for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1146,negative,waiting times,Complaint about waiting over three hours in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1147,negative,access,Complaint about increased distance to ED due to local downgrade.,gemini-3.5-flash,v1,b98c8bdb92186752
+1148,positive,facilities,Praising the well-designed space of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1149,positive,waiting times,Positive review noting the wait time was not as bad as expected.,gemini-3.5-flash,v1,b98c8bdb92186752
+1150,negative,staff,Disappointed by the rude and dismissive behavior of the triage nurse.,gemini-3.5-flash,v1,b98c8bdb92186752
+1151,negative,waiting times,Disappointed by six-hour wait despite wonderful staff.,gemini-3.5-flash,v1,b98c8bdb92186752
+1152,negative,waiting times,Sarcastic complaint about waiting 5 hours in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1153,positive,staff,Expressing gratitude for helpful ED volunteers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1154,neutral,other,Factual reminder about triage category fast-track options.,gemini-3.5-flash,v1,b98c8bdb92186752
+1155,negative,waiting times,Frustration about waiting all night before being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1156,positive,staff,Praising the nurse practitioner for clear communication and attentive care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1157,neutral,other,Sharing a published statistical report on median treatment times.,gemini-3.5-flash,v1,b98c8bdb92186752
+1158,neutral,other,Factual administrative announcement regarding revised clinical pathway document.,gemini-3.5-flash,v1,b98c8bdb92186752
+1159,positive,staff,Praising the nurse practitioner for clear communication and attentive care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1160,negative,waiting times,Disbelief and anger over a 4-hour wait time for an elderly patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1161,neutral,other,Factual update regarding a new triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1162,positive,access,Positive experience with telehealth follow-up preventing a second trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1163,neutral,other,Factual informational reminder about ED fast-track streams.,gemini-3.5-flash,v1,b98c8bdb92186752
+1164,positive,waiting times,Praise for quick stay under two hours from arrival to discharge.,gemini-3.5-flash,v1,b98c8bdb92186752
+1165,neutral,other,Factual report on quarterly ED presentation figures.,gemini-3.5-flash,v1,b98c8bdb92186752
+1166,negative,access,Frustration over hospital ED being placed on bypass repeatedly.,gemini-3.5-flash,v1,b98c8bdb92186752
+1167,negative,staff,Criticism of extreme doctor understaffing during a busy shift.,gemini-3.5-flash,v1,b98c8bdb92186752
+1168,neutral,other,Factual announcement for a community info session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1169,positive,staff,Grateful for helpful volunteers guiding patients in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1170,negative,staff,Unhappy with a rude and dismissive triage nurse.,gemini-3.5-flash,v1,b98c8bdb92186752
+1171,positive,staff,Praise for clear communication and caring attitude from nurse practitioner.,gemini-3.5-flash,v1,b98c8bdb92186752
+1172,positive,staff,Appreciated the thorough and kind doctor despite a three-hour wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1173,neutral,staff,Factual recruitment advertisement for ED registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1174,positive,staff,Expressing gratitude for helpful volunteers in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1175,positive,staff,Expressing gratitude for helpful volunteers in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1176,positive,staff,Praise for wonderful staff despite a 90-minute wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1177,negative,waiting times,Left without treatment after waiting three hours with a injury.,gemini-3.5-flash,v1,b98c8bdb92186752
+1178,neutral,other,Factual reminder about fast-track streams in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1179,negative,staff,Concern over severe nurse shortages and overworked staff.,gemini-3.5-flash,v1,b98c8bdb92186752
+1180,negative,staff,Unhappy with a rude and dismissive triage nurse.,gemini-3.5-flash,v1,b98c8bdb92186752
+1181,negative,waiting times,Dissatisfied with two-hour wait before seeing medical staff.,gemini-3.5-flash,v1,b98c8bdb92186752
+1182,negative,facilities,Complaint about extreme overcrowding and insufficient seating in waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1183,negative,waiting times,Complaint about four-hour ambulance offload delays.,gemini-3.5-flash,v1,b98c8bdb92186752
+1184,positive,facilities,Praise for the well-designed new short stay unit space.,gemini-3.5-flash,v1,b98c8bdb92186752
+1185,neutral,other,Factual report on category 2 ED presentation trends.,gemini-3.5-flash,v1,b98c8bdb92186752
+1186,positive,staff,Praise for wonderful staff despite a six-hour wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1187,negative,access,Criticism of local ED downgrade creating long travel distances.,gemini-3.5-flash,v1,b98c8bdb92186752
+1188,neutral,other,Factual announcement for a community info session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1189,negative,waiting times,Upset about a four-hour wait time for an elderly patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1190,negative,waiting times,Frustration over 90-minute ambulance offload delays.,gemini-3.5-flash,v1,b98c8bdb92186752
+1191,positive,waiting times,Praise for fast service completed in under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1192,neutral,facilities,Factual announcement of a new car park opening.,gemini-3.5-flash,v1,b98c8bdb92186752
+1193,neutral,other,Factual announcement for a community info session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1194,positive,facilities,Praise for the well-designed new short stay unit facility.,gemini-3.5-flash,v1,b98c8bdb92186752
+1195,neutral,other,Factual post sharing published treatment time statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1196,negative,waiting times,Frustration over waiting six hours in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1197,neutral,other,Factual update regarding a new triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1198,neutral,facilities,Factual announcement of a new car park opening.,gemini-3.5-flash,v1,b98c8bdb92186752
+1199,neutral,other,Factual report on quarterly ED presentation figures.,gemini-3.5-flash,v1,b98c8bdb92186752
+1200,neutral,other,Factual administrative update on short stay unit admission criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1201,neutral,other,Factual announcement of a community info session with no personal experience expressed.,gemini-3.5-flash,v1,b98c8bdb92186752
+1202,negative,facilities,Complaining about outdated paper forms system causing intake queues.,gemini-3.5-flash,v1,b98c8bdb92186752
+1203,negative,waiting times,Extremely long wait time resulting in leaving without receiving medical care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1204,neutral,other,Factual report of annual hospital presentation numbers without personal opinion.,gemini-3.5-flash,v1,b98c8bdb92186752
+1205,neutral,staff,Job recruitment announcement for registered nurses with no personal experience.,gemini-3.5-flash,v1,b98c8bdb92186752
+1206,negative,waiting times,Dissatisfaction with excessive four-hour waiting time in emergency department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1207,positive,staff,Expressing gratitude for helpful volunteers assisting patients.,gemini-3.5-flash,v1,b98c8bdb92186752
+1208,negative,waiting times,Negative experience of waiting two hours and leaving without being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1209,negative,access,Reporting hospital bypass status which restricts patient access to emergency care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1210,neutral,other,Factual administrative announcement about updated clinical admission criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1211,negative,access,Complaining about local facility downgrade causing long travel times for care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1212,neutral,other,Public service announcement about fast-track stream availability without personal experience.,gemini-3.5-flash,v1,b98c8bdb92186752
+1213,positive,access,Praising telehealth follow-up service that prevented an unnecessary extra trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1214,neutral,staff,Recruitment announcement for emergency department nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1215,negative,facilities,Complaining about expensive parking creating a barrier to emergency care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1216,negative,waiting times,Upset about five-hour wait time for an elderly patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1217,negative,facilities,Complaining about overcrowded waiting room facilities and inadequate seating.,gemini-3.5-flash,v1,b98c8bdb92186752
+1218,positive,staff,Dominant sentiment praises faultless care despite poor waiting room physical condition.,gemini-3.5-flash,v1,b98c8bdb92186752
+1219,negative,waiting times,Frustration over three-hour waiting room delay and system failure.,gemini-3.5-flash,v1,b98c8bdb92186752
+1220,negative,facilities,Sarcastic complaint about high parking costs combined with long wait times.,gemini-3.5-flash,v1,b98c8bdb92186752
+1221,positive,staff,Praising the triage staff for professional and kind care under pressure.,gemini-3.5-flash,v1,b98c8bdb92186752
+1222,positive,waiting times,Praising quick turnaround time from arrival to discharge under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1223,neutral,other,Administrative reminder of triage fast-track stream availability.,gemini-3.5-flash,v1,b98c8bdb92186752
+1224,neutral,other,Informational update regarding a change in triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1225,negative,waiting times,Complaining about two-hour ambulance offload delay times.,gemini-3.5-flash,v1,b98c8bdb92186752
+1226,neutral,staff,Job advertisement for nursing positions.,gemini-3.5-flash,v1,b98c8bdb92186752
+1227,negative,access,Critique of downgraded local services forcing 90-minute travel for emergency care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1228,neutral,other,Factual release of quarterly presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1229,negative,waiting times,Complaining about a two-hour wait in the regional ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1230,positive,staff,Praising nurse practitioner for clear communication and attentive care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1231,neutral,other,Announcement regarding updated triage intake process at children's ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1232,negative,waiting times,Frustration with four-hour ambulance offload delays.,gemini-3.5-flash,v1,b98c8bdb92186752
+1233,negative,staff,Concern over severe understaffing causing overworked nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1234,negative,staff,Negative experience with rude and dismissive triage nurse.,gemini-3.5-flash,v1,b98c8bdb92186752
+1235,positive,staff,Expressing gratitude to local triage team for professional and kind care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1236,neutral,other,Statistical report release on quarterly presentation trends.,gemini-3.5-flash,v1,b98c8bdb92186752
+1237,negative,facilities,Criticising expensive parking costs at the regional emergency department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1238,neutral,other,Informational reminder about fast-track stream processes.,gemini-3.5-flash,v1,b98c8bdb92186752
+1239,negative,staff,Complaining about unsafe staffing levels with only one doctor rostered.,gemini-3.5-flash,v1,b98c8bdb92186752
+1240,negative,waiting times,Sarcastic complaint regarding a two-hour delay in the waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1241,neutral,other,Factual announcement for a community info session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1242,negative,staff,Negative feedback on a rude and dismissive triage nurse.,gemini-3.5-flash,v1,b98c8bdb92186752
+1243,negative,waiting times,Frustration over a four-hour wait before being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1244,positive,staff,Positive review of a clear and caring nurse practitioner.,gemini-3.5-flash,v1,b98c8bdb92186752
+1245,positive,access,Praise for telehealth follow-up option preventing an extra visit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1246,negative,staff,Negative experience with a rude triage nurse.,gemini-3.5-flash,v1,b98c8bdb92186752
+1247,positive,waiting times,Praise for fast two-hour service at the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1248,negative,facilities,Sarcastic complaint about expensive parking while waiting six hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1249,neutral,other,Factual statistical update on quarterly ED presentations.,gemini-3.5-flash,v1,b98c8bdb92186752
+1250,neutral,other,Factual release of quarterly ED presentation data.,gemini-3.5-flash,v1,b98c8bdb92186752
+1251,neutral,staff,Factual recruitment notice for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1252,positive,staff,Positive feedback on a clear and attentive nurse practitioner.,gemini-3.5-flash,v1,b98c8bdb92186752
+1253,neutral,other,Factual announcement regarding a new triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1254,positive,facilities,Praise for the design of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1255,negative,access,Frustration over unanswered phone calls to emergency.,gemini-3.5-flash,v1,b98c8bdb92186752
+1256,neutral,other,Factual statistical report on quarterly ED presentation trends.,gemini-3.5-flash,v1,b98c8bdb92186752
+1257,negative,access,Negative impact of local ED downgrade increasing travel distance.,gemini-3.5-flash,v1,b98c8bdb92186752
+1258,negative,access,Frustration over unanswered phone calls to regional ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1259,positive,waiting times,Positive appraisal of a four-hour ED wait time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1260,neutral,other,Factual reminder about the fast-track stream process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1261,negative,access,"Negative experience with ED bypass, classified as access per rule 6.",gemini-3.5-flash,v1,b98c8bdb92186752
+1262,neutral,other,Factual report on annual ED presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1263,negative,facilities,Negative feedback on overcrowded waiting room and inadequate seating.,gemini-3.5-flash,v1,b98c8bdb92186752
+1264,negative,facilities,Sarcastic comment on expensive parking and an overnight wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1265,negative,waiting times,Sarcastic complaint about an overnight wait time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1266,positive,staff,Praise for helpful volunteers at the local ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1267,negative,access,Frustration over unanswered phone calls to local ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1268,neutral,other,Factual reminder of fast-track stream for triage categories.,gemini-3.5-flash,v1,b98c8bdb92186752
+1269,neutral,other,Factual statistical report on ED presentation numbers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1270,neutral,other,Factual announcement of a community info session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1271,neutral,other,Factual report on quarterly ED presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1272,negative,facilities,Negative experience with overcrowded waiting room seating.,gemini-3.5-flash,v1,b98c8bdb92186752
+1273,positive,access,Praise for telehealth follow-up saving an additional trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1274,neutral,other,Factual report on annual ED presentation figures.,gemini-3.5-flash,v1,b98c8bdb92186752
+1275,negative,waiting times,Frustration over ongoing 90-minute wait time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1276,negative,facilities,Negative comment on inadequate waiting room seating.,gemini-3.5-flash,v1,b98c8bdb92186752
+1277,negative,waiting times,Frustration over ongoing six-hour wait time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1278,neutral,other,Factual reminder about the fast-track stream policy.,gemini-3.5-flash,v1,b98c8bdb92186752
+1279,negative,waiting times,Complaint about severe ambulance ramping and offload delays.,gemini-3.5-flash,v1,b98c8bdb92186752
+1280,negative,waiting times,Frustration regarding a four-hour wait to be seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1281,negative,waiting times,Left without being seen after waiting 90 minutes with a broken wrist.,gemini-3.5-flash,v1,b98c8bdb92186752
+1282,neutral,other,Factual community information session announcement without personal sentiment.,gemini-3.5-flash,v1,b98c8bdb92186752
+1283,negative,facilities,Complains about lack of working water fountain and inadequate toilets.,gemini-3.5-flash,v1,b98c8bdb92186752
+1284,negative,waiting times,Unhappy about 5-hour ambulance offload delays outside the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1285,positive,waiting times,Pleased to be seen quicker than expected at the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1286,positive,staff,Grateful for ED volunteers helping patients navigate the department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1287,neutral,other,Factual report on annual ED presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1288,negative,access,Complains about regional ED being on bypass due to staff shortages.,gemini-3.5-flash,v1,b98c8bdb92186752
+1289,negative,access,Distressed by local ED downgrade causing a 90-minute travel distance.,gemini-3.5-flash,v1,b98c8bdb92186752
+1290,negative,access,Frustrated by repeated hospital ED bypasses caused by staff shortages.,gemini-3.5-flash,v1,b98c8bdb92186752
+1291,negative,facilities,Sarcastic about paying $28 for parking while waiting 4 hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1292,positive,facilities,Praises the well-designed new short stay unit space.,gemini-3.5-flash,v1,b98c8bdb92186752
+1293,neutral,facilities,Factual announcement about opening a new multi-storey ED car park.,gemini-3.5-flash,v1,b98c8bdb92186752
+1294,negative,facilities,Complains about overcrowded waiting room seating causing people to sit on floors.,gemini-3.5-flash,v1,b98c8bdb92186752
+1295,positive,staff,Praises incredible nurses who provided care despite a 2-hour wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1296,positive,staff,Pleased with clear explanations and attentive care from the nurse practitioner.,gemini-3.5-flash,v1,b98c8bdb92186752
+1297,positive,waiting times,Satisfied with ED care after being seen faster than expected.,gemini-3.5-flash,v1,b98c8bdb92186752
+1298,neutral,other,Factual statistical summary of triage category presentation trends.,gemini-3.5-flash,v1,b98c8bdb92186752
+1299,positive,staff,Expresses gratitude for ED volunteers guiding patients.,gemini-3.5-flash,v1,b98c8bdb92186752
+1300,negative,access,Frustrated by inability to reach the ED by phone after multiple attempts.,gemini-3.5-flash,v1,b98c8bdb92186752
+1301,neutral,staff,Factual job recruitment posting for ED registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1302,neutral,other,Factual reporting of presentation numbers from annual report.,gemini-3.5-flash,v1,b98c8bdb92186752
+1303,negative,facilities,Unhappy with overcrowded waiting room with insufficient seating.,gemini-3.5-flash,v1,b98c8bdb92186752
+1304,negative,waiting times,Upset about spending all night waiting for a son to be seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1305,neutral,other,Factual statistical presentation data from quarterly report.,gemini-3.5-flash,v1,b98c8bdb92186752
+1306,positive,staff,Praises wonderful ED staff despite having an all-night wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1307,neutral,staff,Factual recruitment announcement for ED nursing positions.,gemini-3.5-flash,v1,b98c8bdb92186752
+1308,negative,staff,Critical of severe doctor understaffing during a weekend night shift.,gemini-3.5-flash,v1,b98c8bdb92186752
+1309,neutral,facilities,Factual announcement regarding new car park opening date and capacity.,gemini-3.5-flash,v1,b98c8bdb92186752
+1310,negative,waiting times,Sarcastic complaint about waiting 90 minutes in the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1311,neutral,facilities,Factual administrative announcement of new ED car park.,gemini-3.5-flash,v1,b98c8bdb92186752
+1312,positive,access,Pleased that telehealth follow-up eliminated the need for a second visit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1313,neutral,staff,Factual ED nurse recruitment announcement.,gemini-3.5-flash,v1,b98c8bdb92186752
+1314,positive,staff,Praises incredible nursing care despite a 3-hour wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1315,positive,staff,Appreciates incredible care from nurses following a 2-hour wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1316,positive,access,Positive about telehealth follow-up options saving an additional trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1317,positive,staff,Praises incredible nurses after a 90-minute wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1318,neutral,staff,Factual notice for RN recruitment for winter surge.,gemini-3.5-flash,v1,b98c8bdb92186752
+1319,positive,waiting times,Pleased that the wait time was better than expected.,gemini-3.5-flash,v1,b98c8bdb92186752
+1320,negative,waiting times,Left ED without being seen after waiting 3 hours with broken wrist.,gemini-3.5-flash,v1,b98c8bdb92186752
+1321,negative,access,Repeated hospital bypasses restrict patient access to emergency services.,gemini-3.5-flash,v1,b98c8bdb92186752
+1322,positive,waiting times,Patient was pleased to be seen faster than anticipated.,gemini-3.5-flash,v1,b98c8bdb92186752
+1323,negative,access,Unanswered phone calls prevent patients from reaching the hospital.,gemini-3.5-flash,v1,b98c8bdb92186752
+1324,negative,waiting times,Patient suffered an excessive overnight wait in the emergency room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1325,neutral,other,Factual update on quarterly emergency department presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1326,negative,waiting times,Two-hour wait time to see staff is considered unacceptable.,gemini-3.5-flash,v1,b98c8bdb92186752
+1327,negative,waiting times,Four-hour wait time for an elderly patient is criticized.,gemini-3.5-flash,v1,b98c8bdb92186752
+1328,positive,staff,Praise for triage staff who were professional and kind.,gemini-3.5-flash,v1,b98c8bdb92186752
+1329,negative,waiting times,Five-hour wait before seeing a medical provider.,gemini-3.5-flash,v1,b98c8bdb92186752
+1330,negative,waiting times,Sarcastic complaint about waiting all night for emergency care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1331,negative,waiting times,Sarcastic remark about taking all night to be seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1332,negative,waiting times,Patient left without receiving treatment after a long wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1333,negative,waiting times,Dissatisfaction with a two-hour wait before receiving care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1334,positive,facilities,Positive feedback on the design of the new short stay unit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1335,neutral,staff,Factual job recruitment advertisement for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1336,negative,waiting times,Frustration over waiting three hours without care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1337,negative,facilities,Complaint about broken water fountain and insufficient toilet facilities.,gemini-3.5-flash,v1,b98c8bdb92186752
+1338,positive,staff,Overall positive evaluation due to a kind and thorough doctor.,gemini-3.5-flash,v1,b98c8bdb92186752
+1339,negative,waiting times,Left the ED without being seen after waiting 90 minutes.,gemini-3.5-flash,v1,b98c8bdb92186752
+1340,neutral,other,Neutral summary of annual report presentation data.,gemini-3.5-flash,v1,b98c8bdb92186752
+1341,positive,waiting times,Praise for quick turnaround time under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1342,positive,staff,Gratitude expressed for professional triage team.,gemini-3.5-flash,v1,b98c8bdb92186752
+1343,negative,waiting times,Left without being treated after waiting two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1344,neutral,other,Announcement regarding a change in triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1345,positive,staff,Praise for the kind and professional triage staff.,gemini-3.5-flash,v1,b98c8bdb92186752
+1346,neutral,other,Public notice for an upcoming community information session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1347,positive,staff,Nurse practitioner provided clear explanations and attentive care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1348,negative,waiting times,Anger over a six-hour wait in the emergency room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1349,neutral,staff,Informational posting about nurse recruitment.,gemini-3.5-flash,v1,b98c8bdb92186752
+1350,negative,waiting times,Waiting all night for treatment is unacceptable.,gemini-3.5-flash,v1,b98c8bdb92186752
+1351,neutral,other,Factual notice about a community information event.,gemini-3.5-flash,v1,b98c8bdb92186752
+1352,positive,access,Convenient telehealth follow-up saved a trip to hospital.,gemini-3.5-flash,v1,b98c8bdb92186752
+1353,negative,waiting times,Four-hour wait in emergency waiting area is criticized.,gemini-3.5-flash,v1,b98c8bdb92186752
+1354,positive,staff,Complimenting the nurse practitioner for thorough communication.,gemini-3.5-flash,v1,b98c8bdb92186752
+1355,neutral,other,Informational post regarding fast-track triage streams.,gemini-3.5-flash,v1,b98c8bdb92186752
+1356,negative,access,Frequent hospital bypasses block patient access to care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1357,neutral,other,Administrative reminder about fast-track intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1358,negative,waiting times,Three-hour wait time for an elderly patient is unsatisfactory.,gemini-3.5-flash,v1,b98c8bdb92186752
+1359,positive,access,Telehealth follow-up service prevented an unnecessary second hospital trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1360,positive,staff,Nurse practitioner delivered clear explanations and excellent care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1361,neutral,staff,Factual job recruitment announcement for emergency department nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1362,negative,staff,Expresses concern over understaffing and overworked emergency nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1363,negative,access,Expresses frustration over the emergency department being on bypass.,gemini-3.5-flash,v1,b98c8bdb92186752
+1364,positive,access,Praises telehealth follow-up for preventing an additional hospital trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1365,neutral,other,Factual sharing of published treatment time statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1366,negative,staff,Criticizes severe doctor understaffing during a busy shift.,gemini-3.5-flash,v1,b98c8bdb92186752
+1367,neutral,other,Administrative announcement updating clinical pathway admission criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1368,positive,staff,Praises the triage team for professional and kind care under pressure.,gemini-3.5-flash,v1,b98c8bdb92186752
+1369,neutral,other,Factual report on emergency department presentation volume trends.,gemini-3.5-flash,v1,b98c8bdb92186752
+1370,neutral,other,Administrative update regarding clinical pathway criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1371,positive,staff,Expresses gratitude for helpful emergency department volunteers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1372,negative,waiting times,Complains about a four-hour wait resulting in leaving without care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1373,positive,staff,Praises the doctor's thorough and kind care despite a long wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1374,neutral,other,Factual publication of state treatment time statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1375,positive,staff,Expresses thanks to the triage team for professional service.,gemini-3.5-flash,v1,b98c8bdb92186752
+1376,neutral,other,Factual report on quarterly emergency presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1377,positive,waiting times,Praises the quick wait time and efficient service.,gemini-3.5-flash,v1,b98c8bdb92186752
+1378,negative,waiting times,Expresses anger over a 90-minute wait time for an elderly patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1379,positive,access,Praises telehealth follow-up for saving an unnecessary second trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1380,neutral,other,Announcement regarding a change in the triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1381,negative,facilities,Criticizes poor waiting room facilities and inadequate amenities.,gemini-3.5-flash,v1,b98c8bdb92186752
+1382,negative,facilities,Criticizes poor waiting area conditions and broken water fountain.,gemini-3.5-flash,v1,b98c8bdb92186752
+1383,neutral,other,Informational reminder about a fast-track stream process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1384,positive,access,Praises telehealth follow-up service for convenience.,gemini-3.5-flash,v1,b98c8bdb92186752
+1385,positive,waiting times,Compliments quick overall visit and discharge time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1386,positive,staff,Praises the nurse practitioner for clear communication and good care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1387,neutral,other,Informational reminder about fast-track stream availability.,gemini-3.5-flash,v1,b98c8bdb92186752
+1388,positive,waiting times,Expresses satisfaction with a fast two-hour visit.,gemini-3.5-flash,v1,b98c8bdb92186752
+1389,positive,staff,Praises excellent care despite poor waiting room conditions.,gemini-3.5-flash,v1,b98c8bdb92186752
+1390,positive,access,Appreciates telehealth follow-up that avoided a return trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1391,neutral,other,Factual report of presentation statistics from annual data.,gemini-3.5-flash,v1,b98c8bdb92186752
+1392,positive,staff,Thanks volunteers for helping patients navigate the department.,gemini-3.5-flash,v1,b98c8bdb92186752
+1393,negative,staff,Expresses concern over severe nurse understaffing and workload.,gemini-3.5-flash,v1,b98c8bdb92186752
+1394,neutral,other,Factual update on clinical admission criteria.,gemini-3.5-flash,v1,b98c8bdb92186752
+1395,neutral,other,Factual report on presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1396,negative,facilities,Criticizes inadequate seating in an overcrowded waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1397,negative,facilities,Criticizes outdated paper intake systems causing long queues.,gemini-3.5-flash,v1,b98c8bdb92186752
+1398,positive,staff,Expresses gratitude for helpful emergency department volunteers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1399,positive,staff,Praises the thorough and kind doctor despite a 90-minute wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1400,neutral,other,Factual statistical update on presentation volumes.,gemini-3.5-flash,v1,b98c8bdb92186752
+1401,neutral,other,Factual report of annual emergency presentation stats.,gemini-3.5-flash,v1,b98c8bdb92186752
+1402,neutral,other,Factual reporting of emergency presentation numbers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1403,neutral,other,Factual statistics from an annual report.,gemini-3.5-flash,v1,b98c8bdb92186752
+1404,negative,facilities,Sarcastic complaint about high parking fees and long wait time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1405,neutral,other,Factual presentation statistics from annual report.,gemini-3.5-flash,v1,b98c8bdb92186752
+1406,neutral,staff,Recruitment announcement for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1407,positive,facilities,Praises the new short stay unit and space.,gemini-3.5-flash,v1,b98c8bdb92186752
+1408,neutral,facilities,Factual update about new car park opening.,gemini-3.5-flash,v1,b98c8bdb92186752
+1409,neutral,other,Factual announcement of published median treatment time stats.,gemini-3.5-flash,v1,b98c8bdb92186752
+1410,negative,staff,Expresses frustration over severe doctor understaffing.,gemini-3.5-flash,v1,b98c8bdb92186752
+1411,negative,access,Complaint about local ED downgrade and long distance.,gemini-3.5-flash,v1,b98c8bdb92186752
+1412,positive,staff,Expresses gratitude for helpful ED volunteers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1413,negative,waiting times,Dissatisfied with five-hour wait before seeing anyone.,gemini-3.5-flash,v1,b98c8bdb92186752
+1414,neutral,staff,Recruitment announcement for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1415,negative,waiting times,Unhappy with a two-hour wait for an elderly patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1416,neutral,other,Factual reporting of emergency presentation stats.,gemini-3.5-flash,v1,b98c8bdb92186752
+1417,neutral,other,Factual statistics from an annual report.,gemini-3.5-flash,v1,b98c8bdb92186752
+1418,positive,staff,Praises the quality of care despite poor waiting room conditions.,gemini-3.5-flash,v1,b98c8bdb92186752
+1419,neutral,other,Factual announcement of quarterly presentation figures.,gemini-3.5-flash,v1,b98c8bdb92186752
+1420,neutral,other,Informational announcement regarding fast-track triage stream.,gemini-3.5-flash,v1,b98c8bdb92186752
+1421,negative,waiting times,Critical of six-hour ambulance offload delays.,gemini-3.5-flash,v1,b98c8bdb92186752
+1422,positive,access,Praises telehealth follow-up for avoiding another trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1423,neutral,other,Factual update about a new triage process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1424,positive,staff,Expresses appreciation for helpful volunteers.,gemini-3.5-flash,v1,b98c8bdb92186752
+1425,negative,access,Frustrated by unanswered phone calls to the ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1426,negative,waiting times,Sarcastic comment about a five-hour wait time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1427,negative,access,Complains that expensive parking prevents access to care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1428,neutral,other,Informational announcement about a community session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1429,positive,access,Appreciates telehealth follow-up saving an extra trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1430,negative,facilities,Complains about overcrowded waiting room and inadequate seating.,gemini-3.5-flash,v1,b98c8bdb92186752
+1431,positive,staff,Praises high quality of care despite poor facilities.,gemini-3.5-flash,v1,b98c8bdb92186752
+1432,negative,access,Criticizes ED downgrade causing long travel time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1433,negative,waiting times,Unhappy with four-hour wait before being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1434,negative,facilities,Disgusted by poor toilet facilities and lack of drinking water.,gemini-3.5-flash,v1,b98c8bdb92186752
+1435,negative,facilities,Sarcastic complaint about high parking costs and waiting time.,gemini-3.5-flash,v1,b98c8bdb92186752
+1436,positive,access,Positive feedback on telehealth follow-up option.,gemini-3.5-flash,v1,b98c8bdb92186752
+1437,negative,access,Frustrated by ED being on bypass repeatedly.,gemini-3.5-flash,v1,b98c8bdb92186752
+1438,negative,access,Unhappy about repeated ED bypasses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1439,negative,waiting times,Dissatisfied with a six-hour wait time to see someone.,gemini-3.5-flash,v1,b98c8bdb92186752
+1440,neutral,other,Information announcement regarding triage fast-track stream.,gemini-3.5-flash,v1,b98c8bdb92186752
+1441,positive,staff,Praises doctor for being thorough and kind despite long wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1442,negative,waiting times,Complains about waiting three hours with a child before being seen.,gemini-3.5-flash,v1,b98c8bdb92186752
+1443,negative,facilities,Sarcastic complaint about paying high parking fees to wait three hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1444,positive,waiting times,Praises fast service from arrival to discharge in under two hours.,gemini-3.5-flash,v1,b98c8bdb92186752
+1445,positive,facilities,Praises the well-designed new short stay unit space.,gemini-3.5-flash,v1,b98c8bdb92186752
+1446,neutral,other,Factual post sharing published state treatment time statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1447,positive,staff,Praises doctor for being thorough and kind after two-hour wait.,gemini-3.5-flash,v1,b98c8bdb92186752
+1448,positive,access,Praises telehealth follow-up option for saving an extra trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1449,neutral,staff,Factual recruitment advertisement for registered nurses.,gemini-3.5-flash,v1,b98c8bdb92186752
+1450,positive,staff,Praises triage team for being professional and kind under pressure.,gemini-3.5-flash,v1,b98c8bdb92186752
+1451,negative,staff,Highlights nurse overwork and insufficient staffing levels.,gemini-3.5-flash,v1,b98c8bdb92186752
+1452,neutral,other,Factual report on quarterly emergency presentation volume trends.,gemini-3.5-flash,v1,b98c8bdb92186752
+1453,neutral,other,Factual report on released quarterly ED presentation figures.,gemini-3.5-flash,v1,b98c8bdb92186752
+1454,neutral,other,Factual notification of a new triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1455,positive,facilities,Commends the well-designed new short stay unit space.,gemini-3.5-flash,v1,b98c8bdb92186752
+1456,negative,access,Complains about unanswered phone calls to the regional ED.,gemini-3.5-flash,v1,b98c8bdb92186752
+1457,neutral,staff,Factual job advertisement for registered nurse recruitment.,gemini-3.5-flash,v1,b98c8bdb92186752
+1458,negative,waiting times,Sarcastic comment about a four-hour wait in emergency.,gemini-3.5-flash,v1,b98c8bdb92186752
+1459,neutral,staff,Factual nurse recruitment notice for winter surge roster.,gemini-3.5-flash,v1,b98c8bdb92186752
+1460,negative,waiting times,Frustrated by waiting over two hours in ED waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1461,negative,access,Frustrated by hospital ED being put on ambulance bypass.,gemini-3.5-flash,v1,b98c8bdb92186752
+1462,neutral,other,Factual announcement of a community information session.,gemini-3.5-flash,v1,b98c8bdb92186752
+1463,negative,facilities,Criticizes outdated use of paper intake forms causing long queues.,gemini-3.5-flash,v1,b98c8bdb92186752
+1464,neutral,other,Factual notification regarding a new triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1465,positive,staff,Thanks triage team for professional and kind care under pressure.,gemini-3.5-flash,v1,b98c8bdb92186752
+1466,neutral,other,Factual announcement about updated triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1467,negative,staff,Expresses concern over overworked nurses and inadequate staffing.,gemini-3.5-flash,v1,b98c8bdb92186752
+1468,negative,waiting times,Sarcastic remark about spending two hours in the waiting room.,gemini-3.5-flash,v1,b98c8bdb92186752
+1469,negative,waiting times,Criticizes six-hour ambulance offload delays outside hospital.,gemini-3.5-flash,v1,b98c8bdb92186752
+1470,neutral,other,Factual update on new triage intake process.,gemini-3.5-flash,v1,b98c8bdb92186752
+1471,negative,staff,Criticizes unsafe staffing levels with only one doctor scheduled.,gemini-3.5-flash,v1,b98c8bdb92186752
+1472,negative,access,Expresses concern that high parking fees create a barrier to care.,gemini-3.5-flash,v1,b98c8bdb92186752
+1473,positive,staff,Praises triage staff for professionalism and kindness under pressure.,gemini-3.5-flash,v1,b98c8bdb92186752
+1474,positive,access,Appreciates telehealth follow-up service avoiding another hospital trip.,gemini-3.5-flash,v1,b98c8bdb92186752
+1475,neutral,other,Factual news about new triage intake process implementation.,gemini-3.5-flash,v1,b98c8bdb92186752
+1476,negative,waiting times,Upset about five-hour wait time for an elderly patient.,gemini-3.5-flash,v1,b98c8bdb92186752
+1477,neutral,other,Factual report on annual presentation statistics.,gemini-3.5-flash,v1,b98c8bdb92186752
+1478,positive,waiting times,Commends fast service under two hours from arrival to discharge.,gemini-3.5-flash,v1,b98c8bdb92186752
+1479,positive,staff,Expresses gratitude to triage team for kindness under pressure.,gemini-3.5-flash,v1,b98c8bdb92186752
+1480,positive,staff,Praises nurse practitioner for clear communication and attentive care.,gemini-3.5-flash,v1,b98c8bdb92186752

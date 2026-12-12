@@ -1,0 +1,92 @@
+{
+ "n_tweets": 480,
+ "n_unique_texts": 225,
+ "dup_text_groups": 93,
+ "dup_groups_inconsistent_sentiment": 0,
+ "dup_groups_inconsistent_topic": 1,
+ "n_runs_stability": 3,
+ "unstable_sentiment_of_50": 0,
+ "unstable_topic_of_50": 0,
+ "changed_vs_535": 0,
+ "sent_macro_f1": 0.93,
+ "sent_accuracy": 0.92,
+ "sent_correct": 46,
+ "baseline_535_macro_f1": 0.93,
+ "negative_precision": 0.947,
+ "negative_recall": 0.857,
+ "neutral_precision": 1.0,
+ "neutral_recall": 1.0,
+ "positive_precision": 0.842,
+ "positive_recall": 0.941,
+ "hand_pos_tp": 16,
+ "hand_pos_fp": 3,
+ "hand_pos_precision": 0.842,
+ "sent_f1_ci": [
+  0.86,
+  0.98
+ ],
+ "n_misses": 4,
+ "misses_by_category": {
+  "mixed sentiment": 3,
+  "ground-truth / data quality": 1
+ },
+ "error_rate_by_difficulty": {
+  "clinical vocabulary": 0.0,
+  "mixed sentiment": 0.6,
+  "negation": 0.5,
+  "plain (not flagged)": 0.0,
+  "sarcasm": 0.0
+ },
+ "error_directions": {
+  "negative -> positive": 3,
+  "positive -> negative": 1
+ },
+ "adjusted_negative_share": 0.414,
+ "mixed_wait_n": 13,
+ "mixed_wait_ai_labels": {
+  "positive/staff": 13
+ },
+ "neg_share_if_mixed_relabelled": 0.415,
+ "waiting_neg_share_if_mixed_relabelled": 0.797,
+ "waiting_n_if_mixed_relabelled": 128,
+ "topic_validated": true,
+ "topic_macro_f1": 0.861,
+ "topic_accuracy": 0.86,
+ "waiting_times_precision": 1.0,
+ "waiting_times_recall": 1.0,
+ "topic_confusions": {
+  "access -> other": 4,
+  "other -> staff": 3
+ },
+ "topic_boundary_tweets": {
+  "fast-track stream reminder (I labelled access)": 21,
+  "nurse recruitment notice (I labelled other)": 25,
+  "$28 parking (split in the duplicate check)": 5
+ },
+ "topic_boundary_total": 51,
+ "share_negative": 0.388,
+ "share_neutral": 0.312,
+ "share_positive": 0.3,
+ "topic_share_waiting times": 0.24,
+ "topic_share_staff": 0.262,
+ "topic_share_facilities": 0.117,
+ "topic_share_access": 0.135,
+ "topic_share_other": 0.246,
+ "waiting_times_n": 115,
+ "waiting_times_negative_share": 0.774,
+ "negative_share_by_topic": {
+  "facilities": 0.607,
+  "access": 0.585,
+  "waiting times": 0.774,
+  "other": 0.0,
+  "staff": 0.198
+ },
+ "monthly_tweets_min": 33,
+ "monthly_tweets_max": 45,
+ "monthly_neg_min": 0.282,
+ "monthly_neg_max": 0.512,
+ "monthly_chi2_p": 0.55,
+ "monthly_moe": 0.151,
+ "monthly_avg_n": 40.0,
+ "max_state_gap_pp": 4.5
+}

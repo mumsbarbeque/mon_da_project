@@ -1,0 +1,51 @@
+﻿record_id,tweet_text,topic,topic_comments
+1015,"Only 4 hours in the children’s hospital ED tonight, lightning fast service as always!",waiting times,"Could also be staff (sarcasm about 'fast service'), but the sentiment is a complaint about the 4-hour wait, so labelled waiting times."
+1027,Triage category 2 presentation volumes at the children’s hospital ED trending above the five-year mean this quarter.,other,
+1028,"emergency recruiting registered nurses for the winter surge roster, applications close Friday.",other,"Could also be staff (nursing recruitment), but this is a recruitment advert, not a patient experience of staff, so labelled other."
+1029,"ED short stay unit admission criteria updated, see the revised clinical pathway document.",other,"Could also be access (who can be admitted), but it is an internal clinical pathway update with no patient experience, so labelled other."
+1032,5 hours in the waiting room at emergency and still counting. The system is broken.,waiting times,
+1033,"Can’t fault the care at the local ED, even if the waiting room is falling apart.",staff,"Could also be facilities (waiting room falling apart), but the sentiment is positive because of the care received ('can't fault the care'), so labelled staff."
+1038,Telehealth follow-up after our the base hospital emergency department visit saved us a second trip. More of this please.,access,
+1039,Spent 2 hours in emergency tonight with my son before anyone could see us. This is not okay.,waiting times,
+1041,Another lovely evening at the children’s hospital ED. 90 minutes of premium waiting room entertainment.,waiting times,
+1045,Huge thanks to the triage team at the local ED last night. Professional and kind under pressure.,staff,
+1057,ED wait at emergency was 90 minutes but the nurses were absolutely incredible once we got in.,staff,"Could also be waiting times (90-minute wait), but the sentiment is decided by the nurses being 'absolutely incredible' once seen, so labelled staff."
+1059,Telehealth follow-up after our the children’s hospital ED visit saved us a second trip. More of this please.,access,
+1066,Telehealth follow-up after our the children’s hospital ED visit saved us a second trip. More of this please.,access,
+1070,Love paying $28 for parking to sit in the children’s hospital ED for 90 minutes. Great value.,facilities,"Could also be waiting times (90 minutes), but the sarcasm ('great value') is aimed at the $28 parking cost, which decides the sentiment, so labelled facilities."
+1075,Nurse practitioner at emergency explained everything clearly. Felt genuinely looked after.,staff,
+1079,Triage nurse was rude and dismissive at emergency today. Understand the pressure but that stung.,staff,
+1084,Quarterly ED presentation figures released today show seasonal patterns holding steady.,other,
+1090,Telehealth follow-up after our emergency visit saved us a second trip. More of this please.,access,
+1113,Reminder that the local ED has a dedicated fast-track stream for triage category 4 and 5 presentations.,access,"Could also be waiting times (fast-track aims to cut waits) or other (informational post), but it describes a service stream that determines who can be seen and how, so labelled access."
+1139,Reminder that the children’s hospital ED has a dedicated fast-track stream for triage category 4 and 5 presentations.,access,"Could also be waiting times (fast-track aims to cut waits) or other (informational post), but it describes a service stream that determines who can be seen and how, so labelled access."
+1140,One doctor covering the whole of emergency on a Saturday night. Set up to fail.,staff,"Could also be access (ability to be seen safely), but the complaint is about a single doctor covering the department, i.e. clinician numbers, so labelled staff."
+1150,Triage nurse was rude and dismissive at the base hospital emergency department today. Understand the pressure but that stung.,staff,
+1152,Another lovely evening at our regional ED. 5 hours of premium waiting room entertainment.,waiting times,
+1180,Triage nurse was rude and dismissive at the base hospital emergency department today. Understand the pressure but that stung.,staff,
+1191,From arrival to discharge in under two hours at our regional ED. Credit where due.,waiting times,"Could also be staff ('credit where due'), but the praise is for the speed of arrival to discharge, so labelled waiting times."
+1240,Another lovely evening at the local ED. 2 hours of premium waiting room entertainment.,waiting times,
+1242,Triage nurse was rude and dismissive at emergency today. Understand the pressure but that stung.,staff,
+1255,Tried calling emergency four times today. No answer. How do people check anything?,access,
+1258,Tried calling our regional ED four times today. No answer. How do people check anything?,access,
+1259,The wait at the local ED wasn’t as bad as people say. In and out in 4 hours.,waiting times,
+1295,ED wait at emergency was 2 hours but the nurses were absolutely incredible once we got in.,staff,"Could also be waiting times (2-hour wait), but the sentiment is decided by the nurses being 'absolutely incredible' once seen, so labelled staff."
+1331,The wait at the children’s hospital ED wasn’t as bad as people say. In and out in all night.,waiting times,
+1335,"the children’s hospital ED recruiting registered nurses for the winter surge roster, applications close Friday.",other,"Could also be staff (nursing recruitment), but this is a recruitment advert, not a patient experience of staff, so labelled other."
+1342,Huge thanks to the triage team at emergency last night. Professional and kind under pressure.,staff,
+1345,Huge thanks to the triage team at the base hospital emergency department last night. Professional and kind under pressure.,staff,
+1346,"Community info session on when to use urgent care vs emergency, Thursday 6pm at the library.",other,"Could also be access (when to use urgent care vs emergency), but it is a community event notice rather than an experience of getting care, so labelled other."
+1349,"the base hospital emergency department recruiting registered nurses for the winter surge roster, applications close Friday.",other,"Could also be staff (nursing recruitment), but this is a recruitment advert, not a patient experience of staff, so labelled other."
+1352,Telehealth follow-up after our the local ED visit saved us a second trip. More of this please.,access,
+1355,Reminder that the children’s hospital ED has a dedicated fast-track stream for triage category 4 and 5 presentations.,access,"Could also be waiting times (fast-track aims to cut waits) or other (informational post), but it describes a service stream that determines who can be seen and how, so labelled access."
+1357,Reminder that emergency at our hospital has a dedicated fast-track stream for triage category 4 and 5 presentations.,access,"Could also be waiting times (fast-track aims to cut waits) or other (informational post), but it describes a service stream that determines who can be seen and how, so labelled access."
+1358,"Took mum to emergency at our hospital, told the wait is 3 hours. She is 84. How is this acceptable?",waiting times,
+1359,Telehealth follow-up after our the children’s hospital ED visit saved us a second trip. More of this please.,access,
+1367,"ED short stay unit admission criteria updated, see the revised clinical pathway document.",other,"Could also be access (who can be admitted), but it is an internal clinical pathway update with no patient experience, so labelled other."
+1373,Waited 5 hours but the doctor who finally saw dad was thorough and kind.,staff,"Could also be waiting times (5-hour wait), but the sentiment is decided by the doctor being 'thorough and kind', so labelled staff."
+1385,From arrival to discharge in under two hours at the base hospital emergency department. Credit where due.,waiting times,"Could also be staff ('credit where due'), but the praise is for the speed of arrival to discharge, so labelled waiting times."
+1386,Nurse practitioner at emergency explained everything clearly. Felt genuinely looked after.,staff,
+1389,"Can’t fault the care at the children’s hospital ED, even if the waiting room is falling apart.",staff,"Could also be facilities (waiting room falling apart), but the sentiment is positive because of the care received ('can't fault the care'), so labelled staff."
+1393,"Nurses at the local ED are clearly run off their feet. Not their fault, there just aren’t enough of them.",staff,"Could also be waiting times (implied by overstretched nurses), but the tweet is about nurse numbers/workload and says it's not their fault, so labelled staff (experience, not cause)."
+1404,Love paying $28 for parking to sit in the local ED for 4 hours. Great value.,facilities,"Could also be waiting times (4 hours), but the sarcasm ('great value') is aimed at the $28 parking cost, which decides the sentiment, so labelled facilities."
+1421,Ambulances ramped outside emergency at our hospital again this morning. six hours to offload. Something has to change.,waiting times,"Could also be access (ambulance ramping blocks entry to care), but the complaint is the six-hour offload delay, so labelled waiting times."
